@@ -1,0 +1,19 @@
+{
+  "name": "blackout-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord pour la faction BlackOut sur Palladium Bedrock",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["discord", "bot", "faction", "palladium"],
+  "author": "BlackOut Faction",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "minecraft-server-util": "^5.4.3"
+  }
+}
